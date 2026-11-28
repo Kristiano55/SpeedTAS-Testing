@@ -38,6 +38,8 @@ concurrency:
 
 jobs:
   update:
+    # The schedule runs only on the live site; SpeedTAS-Testing still updates when started by hand.
+    if: github.repository == 'Kristiano55/SpeedTAS' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:

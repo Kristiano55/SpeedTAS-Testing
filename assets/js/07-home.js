@@ -76,7 +76,7 @@
       main.innerHTML = `
     ${GAME === 'tmnf' ? '<div id="liveSlot"></div>' : ''}
     <header class="page-head">
-      ${archive ? `<div class="kicker">${gameName} · Off-season · ${E(info.label)} starts ${E(fmtLisbonDay(info.start))}</div>
+      ${archive ? `<div class="kicker">${gameName} · Off-season · ${startAnnounced(info) ? `${E(info.label)} starts ${E(fmtLisbonDay(info.start))}` : `${E(info.label)} coming soon`}</div>
       <h1>${E(SEASON_INFO[ARCHIVE_DEFAULT].label)} <em>final standings</em></h1>
       <p>One hour to TAS a map, fastest run wins. ${E(info.label)} is coming soon. Until then, here's how ${E(SEASON_INFO[ARCHIVE_DEFAULT].label)} finished after ${plural(totalEditions, 'edition')}.</p>` : `<div class="kicker">${gameName} · ${info && info.editions ? `${totalEditions} of ${info.editions} editions run` : plural(totalEditions, 'edition') + ' run'}</div>
       <h1>${E(S2L())} <em>${seasonDone ? 'final standings' : 'standings'}</em></h1>
@@ -87,7 +87,7 @@
     <div class="home-grid">
       <article class="panel latest" aria-label="Latest edition result">
         <div class="latest-head">
-          <div><div class="panel-label">${archive ? E(SEASON_INFO[ARCHIVE_DEFAULT].label) + ' finale' : 'Latest result'}</div><h2>${latestEdition ? 'Edition ' + E(latestEdition.edition) : (preSeason && info.start ? `${E(info.label)} starts ${E(fmtLisbonDay(info.start))}` : 'Waiting for the first result')}</h2>${preSeason && !archive ? `<p class="latest-sub">The opening edition's podium appears here right after the race.</p>` : ''}</div>
+          <div><div class="panel-label">${archive ? E(SEASON_INFO[ARCHIVE_DEFAULT].label) + ' finale' : 'Latest result'}</div><h2>${latestEdition ? 'Edition ' + E(latestEdition.edition) : (preSeason && info.start ? (startAnnounced(info) ? `${E(info.label)} starts ${E(fmtLisbonDay(info.start))}` : `${E(info.label)} coming soon`) : 'Waiting for the first result')}</h2>${preSeason && !archive ? `<p class="latest-sub">The opening edition's podium appears here right after the race.</p>` : ''}</div>
           ${latestEdition ? `<a class="btn" href="#/edition/${sk}${enc(latestEdition.edition)}">Full results →</a>` : ''}
         </div>
         ${latestEntries.length > 3 ? `<ol class="latest-rest" aria-label="Other finishers">${latestEntries.filter(([, place]) => place > 3).slice(0, 7).map(([n, place]) => `<li><a href="#/player/${sk}${enc(n)}"><span class="num">P${place}</span>${E(n)}</a></li>`).join('')}${latestEntries.length > 10 ? `<li class="more">+${latestEntries.length - 10} more</li>` : ''}</ol>` : ''}
@@ -95,7 +95,11 @@
         ${podiumHTML(latestPodium, `#/player/${sk}`)}
       </article>
       <aside class="home-side">
-        ${GAME === 'tm20' ? '' : `<div class="panel next-up" aria-label="Next edition">
+        ${GAME === 'tm20' ? '' : preSeason && !startAnnounced(info) ? `<div class="panel next-up" aria-label="Next edition">
+          <div class="panel-label">Next SpeedTAS</div>
+          <div class="note-title">${E(info.label)} start date to be announced</div>
+          <small>Editions run Saturdays at ${EDITION_HOUR_LISBON}:00 Lisbon time</small>
+        </div>` : `<div class="panel next-up" aria-label="Next edition">
           <div class="panel-label">${next && next.iso === (info && info.start) ? E(info.label) + ' opener starts in' : 'Next SpeedTAS starts in'}</div>
           <div class="countdown" id="countdown"></div>
           <small>${next ? E(fmtLisbonDay(next.iso)) + ' · ' : 'Every Saturday · '}${EDITION_HOUR_LISBON}:00 Lisbon time${next ? E(yourTime(next.at)) : ''}</small>

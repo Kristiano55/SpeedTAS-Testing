@@ -31,8 +31,11 @@
     const SEASON_INFO = {
       s1: {label: 'Season 1', short: 'S1', bestOf: null},
       s2: {label: 'Season 2', short: 'S2', bestOf: null},
-      s3: {label: 'Season 3', short: 'S3', bestOf: 9, editions: 12, start: '2027-02-06'}
+      s3: {label: 'Season 3', short: 'S3', bestOf: 9, editions: 12, start: '2027-02-06', announced: false}
     };
+    /* announced: false keeps the start date off the site ("coming soon", no countdown) until it's public.
+       The date itself still drives the schedule and the data robot. Set it to true once it's announced. */
+    const startAnnounced = info => !!(info && info.start && info.announced !== false);
     const TMNF_SEASON_ORDER = ['s3', 's2', 's1']; // newest first, as shown in the season pickers
     /* Saturdays without a points edition (mid-season and off-season breaks), Lisbon dates. */
     const SCHEDULE_BREAKS = ['2027-03-20', '2027-05-08', '2027-05-15', '2027-05-22', '2027-05-29', '2027-07-17', '2027-09-04', '2027-09-11', '2027-09-18', '2027-11-06', '2027-12-25', '2028-01-01', '2028-01-08', '2028-01-15', '2028-01-22'];

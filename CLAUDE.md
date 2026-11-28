@@ -1,7 +1,8 @@
 # SpeedTAS — notes for Claude
 
 Trackmania TAS competition stats site (players get one hour to TAS a map). Vanilla HTML/CSS/JS on GitHub Pages,
-no build step: https://kristiano55.github.io/SpeedTAS-Testing/ · repo Kristiano55/SpeedTAS-Testing.
+no build step: https://kristiano55.github.io/SpeedTAS/ · repo Kristiano55/SpeedTAS (live since 28 Nov 2026;
+Kristiano55/SpeedTAS-Testing is the old test copy, push to both until Kristiano says otherwise).
 
 ## Find things fast
 - **Read `docs/project-map.md` first.** It lists every part, file, line range and function (generated from the
@@ -33,7 +34,8 @@ no build step: https://kristiano55.github.io/SpeedTAS-Testing/ · repo Kristiano
   from `/events/<event>/replays/<replay>/download` (see `docs/project-map.md` → Inputs).
 - Event titles must look like "SpeedTAS S3 #4" / "SpeedTAS Season 3 #4"; S3 maps "SpeedTAS 3 #4" on TMX.
 - Season 2 ends with #45 (28 Nov 2026, counts for points). S2 "Edition 100" is a deliberate special. Season 3:
-  best 9 of 12, starts 6 Feb 2027 (dates and breaks in `assets/js/01-config.js`).
+  best 9 of 12, planned start 6 Feb 2027 but NOT announced: `announced: false` in `assets/js/01-config.js` keeps the
+  date off the site. Don't show it anywhere until Kristiano says it's public.
 - Data commits come from `speedtas-bot` (update-data.yml: Saturday every 30 min 17:17–21:47 UTC, Sunday,
   Wednesday). Problems open a GitHub issue labelled `data-update`; the next clean run closes it.
 

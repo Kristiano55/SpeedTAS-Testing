@@ -62,12 +62,12 @@ The settings: sheet links, points table, season list (S1, S2, S3 with best 9 of 
 
 Good to know: Change a season's start date, edition count or breaks here. The data robot reads this file too, for the missing-results check.
 
-- `assets/js/01-config.js` lines 1–153:
-  - `goSeason` 42
-  - `labelFor` 52
-  - `seasonOptions` 58
-  - `loadSeason1Snapshot` 115
-  - `loadSeason1` 121
+- `assets/js/01-config.js` lines 1–156:
+  - `goSeason` 45
+  - `labelFor` 55
+  - `seasonOptions` 61
+  - `loadSeason1Snapshot` 118
+  - `loadSeason1` 124
 Used by: Player names, Loading data, Stats engine, Guard & report
 
 #### Player names
@@ -241,22 +241,22 @@ Used by: Router & boot
 
 The standings table (sortable, Show all, CSV), the latest result card with its map, the countdown and live Saturday banner, and who can still win.
 
-- `assets/js/07-home.js` lines 1–402:
+- `assets/js/07-home.js` lines 1–406:
   - `renderHome` 3 — draws the home page
-  - `fillLatestMap` 197 — map strip on the latest result
-  - `sortBoard` 219
-  - `setupSortableTable` 235
-  - `exportLeaderboardCSV` 256
-  - `lisbonMoment` 269
-  - `nextEditionLisbon` 278
-  - `startCountdown` 294 — next edition countdown
-  - `tick` 296
-  - `titleRace` 321 — who can still win
-  - `titleRaceHTML` 331
-  - `todaysEdition` 357
-  - `liveState` 364
-  - `liveBannerHTML` 376
-  - `startLiveBanner` 383 — live Saturday banner
+  - `fillLatestMap` 201 — map strip on the latest result
+  - `sortBoard` 223
+  - `setupSortableTable` 239
+  - `exportLeaderboardCSV` 260
+  - `lisbonMoment` 273
+  - `nextEditionLisbon` 282
+  - `startCountdown` 298 — next edition countdown
+  - `tick` 300
+  - `titleRace` 325 — who can still win
+  - `titleRaceHTML` 335
+  - `todaysEdition` 361
+  - `liveState` 368
+  - `liveBannerHTML` 380
+  - `startLiveBanner` 387 — live Saturday banner
 
 Uses: Stats engine, Charts
 
