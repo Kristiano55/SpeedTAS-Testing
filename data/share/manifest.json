@@ -2,17 +2,17 @@
  "design": 1,
  "pages": {
   "share/s/s2": {
-   "hash": "2480f1febf",
+   "hash": "2420279b9e",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/sneak": {
-   "hash": "6a33fe01e0",
+   "hash": "77dd90c850",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/rio": {
-   "hash": "4d574c1277",
+   "hash": "d332b31bd9",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -22,12 +22,12 @@
    "changed": "2026-11-28"
   },
   "share/p/s2/midnight": {
-   "hash": "7ba9b0521a",
+   "hash": "f66f3e2b07",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/oogy749": {
-   "hash": "ffc4e17d59",
+   "hash": "654f8842e1",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -42,7 +42,7 @@
    "changed": "2026-11-28"
   },
   "share/p/s2/kim": {
-   "hash": "d7147f9504",
+   "hash": "3cc7010723",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -71,33 +71,33 @@
    "complete": true,
    "changed": "2026-11-28"
   },
+  "share/p/s2/bedeux": {
+   "hash": "681b36db9b",
+   "complete": true,
+   "changed": "2026-11-28"
+  },
   "share/p/s2/happytas": {
-   "hash": "499754cc74",
+   "hash": "f8d8bfa3ad",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/kristiano": {
-   "hash": "3472b77acd",
+   "hash": "da9f1268a1",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/lildemo": {
-   "hash": "dd703bbe78",
+   "hash": "8d590b2841",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/charlie": {
-   "hash": "6a4618ab62",
+   "hash": "e339669ed5",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/fabi": {
-   "hash": "469b169b3f",
-   "complete": true,
-   "changed": "2026-11-28"
-  },
-  "share/p/s2/bedeux": {
-   "hash": "808add2d93",
+   "hash": "c5bf80c692",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -121,23 +121,23 @@
    "complete": true,
    "changed": "2026-11-28"
   },
+  "share/p/s2/gorgman": {
+   "hash": "b314d05258",
+   "complete": true,
+   "changed": "2026-11-28"
+  },
   "share/p/s2/exix": {
-   "hash": "6cd75d6db6",
+   "hash": "060292a464",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/magon": {
-   "hash": "7455657c5e",
-   "complete": true,
-   "changed": "2026-11-28"
-  },
-  "share/p/s2/gorgman": {
-   "hash": "8520375906",
+   "hash": "7cf31d2301",
    "complete": true,
    "changed": "2026-11-28"
   },
   "share/p/s2/nicoreborn": {
-   "hash": "90dd304e61",
+   "hash": "c8131c451a",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -146,13 +146,13 @@
    "complete": true,
    "changed": "2026-11-28"
   },
-  "share/p/s2/naicou": {
-   "hash": "405ae82200",
+  "share/p/s2/elliott": {
+   "hash": "3c05660765",
    "complete": true,
    "changed": "2026-11-28"
   },
-  "share/p/s2/elliott": {
-   "hash": "7b4b66596f",
+  "share/p/s2/naicou": {
+   "hash": "eb98c0c50f",
    "complete": true,
    "changed": "2026-11-28"
   },
@@ -513,6 +513,11 @@
   },
   "share/e/s2/44": {
    "hash": "80e053d0b5",
+   "complete": true,
+   "changed": "2026-11-28"
+  },
+  "share/e/s2/45": {
+   "hash": "b3104f1f42",
    "complete": true,
    "changed": "2026-11-28"
   },

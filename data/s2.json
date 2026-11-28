@@ -648,6 +648,20 @@
     "Kim": 2,
     "Gorgman": 6
    }
+  },
+  {
+   "edition": "45",
+   "results": {
+    "Sneak": 5,
+    "Elliott": 7,
+    "Bedeux": 1,
+    "Rio": 3,
+    "Oogy749": 4,
+    "Midnight": 2,
+    "Kim": 9,
+    "NicoReborn": 8,
+    "Gorgman": 6
+   }
   }
  ],
  "players": [
@@ -711,5 +725,5 @@
   "Prow",
   "Gorgman"
  ],
- "updatedAt": "2026-11-26T19:37:47.423Z"
+ "updatedAt": "2026-11-28T20:57:43.485Z"
 }
