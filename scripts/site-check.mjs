@@ -67,7 +67,17 @@ try {
   check(/standings/i.test(await h1(d)), `home renders ("${await h1(d)}")`);
   check(await d.evaluate(() => document.querySelectorAll('#leaderboardTable tbody tr:not(.empty-row)').length > 0 || /Season 3/.test(document.querySelector('h1').textContent)), 'home table has rows');
   check(await d.evaluate(() => !!(window.Chart && Chart.getChart(document.getElementById('progressChart')))), 'title-race chart drawn');
-  if (!SIM) check(await d.evaluate(() => !document.getElementById('latestMap') || !document.getElementById('latestMap').hidden), 'latest result shows its map'); // sample S3 has no map data
+  // The card stays hidden on purpose until the newest map is on TMX (or times are in), often hours after an
+  // edition. Only fail when maps.json already has that edition's map and the card still isn't showing.
+  if (!SIM) check(await d.evaluate(async () => {
+    const el = document.getElementById('latestMap');
+    if (!el || !el.hidden) return true;
+    const m = ((document.querySelector('.latest .btn[href^="#/edition/"]') || {}).getAttribute?.('href') || '').match(/^#\/edition\/([^/]+)\/(.+)$/);
+    if (!m) return false;
+    const maps = await fetch('data/maps.json').then(r => r.json()).catch(() => ({}));
+    const key = typeof mapKeyFor === 'function' ? mapKeyFor(m[1]) : m[1];
+    return !(maps[key] || {})[decodeURIComponent(m[2])];
+  }), 'latest result shows its map (when the map is known)'); // sample S3 has no map data
   check(/ · SpeedTAS Stats$/.test(await d.title()), `tab title follows the page ("${await d.title()}")`);
   const more = await d.$('#boardMore');
   if (more) {
